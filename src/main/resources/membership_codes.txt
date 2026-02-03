@@ -1,0 +1,8 @@
+abc
+gold
+promo
+vip
+deal
+test
+code
+offer

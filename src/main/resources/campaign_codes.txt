@@ -1,0 +1,11 @@
+abc
+xyz
+sale
+promo
+vip
+gold
+free
+deal
+test
+code
+offer
